@@ -1,0 +1,5 @@
+com\samplespringboot\demo\Controllers\UserController.class
+com\samplespringboot\demo\model\User.class
+com\samplespringboot\demo\repository\UserRepository.class
+com\samplespringboot\demo\DemoApplication.class
+com\samplespringboot\demo\entity\UserEntity.class
